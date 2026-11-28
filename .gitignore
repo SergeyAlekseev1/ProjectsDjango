@@ -1,0 +1,12 @@
+*env/
+.env
+.vscode/
+.idea
+__pycache__/
+*.py[cod]
+db.*
+*.db
+*.sqlite
+*.sqlite3
+temp/
+*.tmp
