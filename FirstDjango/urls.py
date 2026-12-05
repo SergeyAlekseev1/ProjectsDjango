@@ -16,8 +16,12 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from MainApp import views
+from MainApp.views import views
 
 urlpatterns = [
-    path("", views.home)
+    path('', views.home),
+    path('about', views.about),
+    path('admin/', admin.site.urls),
+    path('items/<int:number>', views.item),
+    path('items', views.getItems)
 ]
