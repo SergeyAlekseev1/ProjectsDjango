@@ -4,6 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Items</title>
+    <style>
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3px;
+        border: 2px solid black;
+        border-radius: 8px;
+        width: fit-content;
+    }
+
+    .border{
+        border: 1px solid black;
+        padding: 15px;
+        margin: 10px;
+        border-radius: 8px;
+        width: 250px;
+    }
+    
+    .border p, h2 {
+        margin: 5px 0;
+    }
+  </style>
 </head>
 <body>
     <header>
@@ -11,13 +34,23 @@
     </header>
     <hr>
     <h1>Список товаров</h1>
-    <ol>
-    {% for item in items %}
-        <li><a href="/items/{{ item.id }}">{{ item.name }}</a></li>
-    {% empty %}
-        Товаров нет
-    {% endfor %}
-    <ol>
+
+    <div class="grid">
+        {% for item in items %}
+            <div class="border">
+                <h2>{{item.name}}</h2>
+                <p>Бренд: <strong>{{item.brand}}</strong></p>
+                {% if item.count == 0 %}
+                    <p>Колличество: Товара нет в наличии</p>
+                {% else %}
+                    <p>Колличество: {{item.count}}</p>
+                {% endif %} 
+                <a href="/items/{{ item.id }}">Подробнее</a>
+            </div>
+        {% empty %}
+            <p>Товаров нет</p>
+        {% endfor %}
+    </div>
 
 </body>
 </html>

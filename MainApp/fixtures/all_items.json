@@ -5,7 +5,8 @@
     "fields": {
         "name": "Кроссовки",
         "brand": "abibas",
-        "count": 10
+        "count": 10,
+        "description": "Удобные кроссовки для повседневной носки."
     }
 },
 {
@@ -14,7 +15,8 @@
     "fields": {
         "name": "Кроссовки Nike",
         "brand": "Nike",
-        "count": 20
+        "count": 20,
+        "description": "Самые топовые кроссовки на всем диком западе"
     }
 },
 {
@@ -23,7 +25,8 @@
     "fields": {
         "name": "Прохладный напиток",
         "brand": "Coca-cola",
-        "count": 14
+        "count": 14,
+        "description": "свежий и приятный напиток"
     }
 },
 {
@@ -32,7 +35,8 @@
     "fields": {
         "name": "Прохладный напиток",
         "brand": "Sprite",
-        "count": 14
+        "count": 14,
+        "description": ""
     }
 },
 {
@@ -41,7 +45,18 @@
     "fields": {
         "name": "картофель фри",
         "brand": "mak",
-        "count": 14
+        "count": 14,
+        "description": ""
+    }
+},
+{
+    "model": "MainApp.item",
+    "pk": 6,
+    "fields": {
+        "name": "Ноутбук",
+        "brand": "Lenovo",
+        "count": 0,
+        "description": "мощь и все"
     }
 }
 ]

@@ -17,7 +17,8 @@ class views:
             "email":"vasya@mail.ru"
         }
         return render(request, "index.html", context=context)
-    
+
+
     @staticmethod
     def about(request):
         author = {
