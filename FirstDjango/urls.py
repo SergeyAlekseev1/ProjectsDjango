@@ -22,6 +22,6 @@ urlpatterns = [
     path('', views.home),
     path('about', views.about),
     path('admin/', admin.site.urls),
-    path('item/<int:number>', views.item),
+    path('items/<int:number>', views.item),
     path('items', views.getItems)
 ]
