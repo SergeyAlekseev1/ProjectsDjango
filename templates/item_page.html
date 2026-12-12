@@ -3,29 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Item page</title>
 </head>
 <body>
     <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a>  / <a href="/items"> Items </a> 
+        / <a href="/"> Home </a> / <a href="/about"> About </a> / <a href="/items"> Items </a>
     </header>
     <hr>
-    <dl>
-        <dt><h2> <strong>{{item.name}}</h2></strong></dt>
-        <dt>Бренд: <strong>{{item.brand}}</strong></dt>
+    <h2> Имя: {{ item.name }} </h2>
 
-        {% if item.count == 0 %}
+    <div>
+        <p> Количество: {{ item.count | default:"товар отсутствует" }} </p>
+    </div>
+    <div>
+        <p>Бренд: {{ item.brand }} </p>
+    </div>
+    <div> 
+        <p>Описание: {{ item.description }}</p>
+    </div>
+    <br>
+    <hr>
+    <p> <a href='/item'> Назад к списку товаров </a></p>
 
-            <dt>Колличество: <strong>Товара нет в наличии </strong></dt>
-            
-        {% else %}
-            <dt>Колличество: <strong>{{item.count}}</strong></dt>
 
-        {% endif %}
-            </dl>
-        <p>Описание: {{item.description}}</p>
-    <p>
-        <a href="/items">Назад к списку товаров</a>
-    </p>
 </body>
 </html>
