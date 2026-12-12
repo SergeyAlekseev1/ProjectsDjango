@@ -1,10 +1,14 @@
 {% extends "base.html" %}
 
+{% load static %}
+
 {% block title %}
     Home
 {% endblock title %}
 
 {% block content %}
+
+    <img width="50px" src="{% static "images/django.svg" %}" alt="my_image">
 <hr>
     <h1> "Привествую" </h1>
     Меня зовут: <i> {{name}}</i><br>
