@@ -2,10 +2,31 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>
+        {% block title %}
+            base
+        {% endblock title %}
+    </title>
+
+    {% block style %}
+        {# Это общая css для всех страниц #}
+        <link rel="stylesheet" href="style.css">
+        {# Но каждая страница может содержать доп.уникальные css #}
+    {% endblock %}
 </head>
 <body>
-    
+<header>
+    / <a href="{% url "home" %}"> Home </a> / <a href= "{% url "about" %}"> About </a> / <a href="{% url "item-list" %}"> Items </a>
+</header>
+<main>
+    {#  Содержимое этого блока уникально на каждой странице #}
+    {% block content %}
+    {% endblock %}
+</main>
+<footer>
+    <br>
+    <hr>
+    <i>{%now "d F Y"%}</i>
+</footer>
 </body>
 </html>

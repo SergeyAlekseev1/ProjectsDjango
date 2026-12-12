@@ -1,20 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main page</title>
-</head>
-<body>
-    <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a>  / <a href="/items"> Items </a> 
-    </header>
-    <hr>
+{% extends "base.html" %}
+
+{% block title %}
+    Home
+{% endblock title %}
+
+{% block content %}
+<hr>
     <h1> "Привествую" </h1>
     Меня зовут: <i> {{name}}</i><br>
     Мой email: <i> {{email}}</i><br>
 
     Это главная страница проекта
-
-</body>
-</html>
+{% endblock content%}

@@ -1,20 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a>  / <a href="/items"> Items </a> 
-    </header>
-    <hr>
+{% extends "base.html" %}
+
+{% block title %}
+    ERROR
+{% endblock title %}
+
+{% block content %}
+<hr>
     <ul>
         {% for error in errors %}
             <li> {{error}}</li>
         {% endfor %}
 <br>
 <hr>
-</body>
-</html>
+
+{% endblock content%}

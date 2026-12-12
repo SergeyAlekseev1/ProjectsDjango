@@ -1,15 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Item page</title>
-</head>
-<body>
-    <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a> / <a href="/items"> Items </a>
-    </header>
-    <hr>
+{% extends "base.html" %}
+
+{% block title %}
+    {{ item.name }}
+{% endblock title %}
+
+{% block content %}
+<hr>
     <h2> Имя: {{ item.name }} </h2>
 
     <div>
@@ -21,10 +17,7 @@
     <div> 
         <p>Описание: {{ item.description }}</p>
     </div>
-    <br>
-    <hr>
-    <p> <a href='/item'> Назад к списку товаров </a></p>
 
+    <p> <a href="{% url "item-list" %}"> Назад к списку товаров </a></p>
 
-</body>
-</html>
+{% endblock content%}
