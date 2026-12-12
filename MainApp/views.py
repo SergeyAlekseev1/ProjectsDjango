@@ -1,7 +1,7 @@
 from django.http import HttpResponse
 from django.shortcuts import render
 from pprint import pprint
-from MainApp.models import Item
+from MainApp.models import Item, Color
 from django.core.exceptions import ObjectDoesNotExist
 # Create your views here.
 class views:
@@ -36,11 +36,12 @@ class views:
     @staticmethod
     def item(request, number = None):   
         try:
-             item = Item.objects.get(id=number)
+            item = Item.objects.get(id=number)
+            colors = item.colors.all()
         except ObjectDoesNotExist:  
             return render(request, "errors.html", {"errors": [f"Item with id={number} not found"]})
         else:
-            context = {"item": item}
+            context = {"item": item, "colors": colors}
             return render(request, "item_page.html", context=context)
                 
         

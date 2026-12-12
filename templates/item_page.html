@@ -14,6 +14,14 @@
     <div>
         <p>Бренд: {{ item.brand }} </p>
     </div>
+    <div>
+        <p> цвет: </p>
+        <ul class="color-list">
+        {% for color in colors %}
+            <li style="--color: {{color.name}};">{{color.name}}</li>
+        {% endfor %}
+        </ul>
+    </div>
     <div> 
         <p>Описание: {{ item.description }}</p>
     </div>

@@ -1,0 +1,19 @@
+    .color-list {
+    list-style: none;
+    padding: 0;
+    }
+
+    .color-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    }
+
+    .color-list li::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    background-color: var(--color);
+    }
